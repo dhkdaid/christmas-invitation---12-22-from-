@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#681f25">
+  <title>A Christmas Letter Has Arrived</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="postmark" aria-hidden="true">NORTH POLE<br><span>✦</span><br>DEC 25</div>
+    <p class="eyebrow">A SPECIAL DELIVERY · DECEMBER 2026</p>
+    <h1 class="page-title">A Christmas<br><em>Letter</em> Has Arrived</h1>
+
+    <section class="mail-stage" aria-label="크리스마스 초대장">
+      <div class="envelope" id="envelope">
+        <div class="env-back"></div>
+        <div class="letter-peek" id="letterPeek">
+          <div class="peek-top">A LITTLE NOTE FOR YOU</div>
+          <div class="peek-holly">❧</div>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="wax-seal" aria-hidden="true">✦</div>
+        <div class="address">
+          <span class="to-label">DELIVERED TO</span>
+          <strong id="recipientOnEnvelope">My Dear Friend</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="intro">
+      <p class="small-cap">YOU'VE GOT MAIL</p>
+      <h2>당신에게 작은 편지가 도착했어요.</h2>
+      <p>봉투 안에 담긴 크리스마스 초대장을 확인해 보세요.</p>
+      <button class="primary" id="openButton">YES, OPEN IT <span>↗</span></button>
+      <p class="hint">소리를 켜두면 작은 종소리와 함께 열려요.</p>
+    </section>
+
+    <section class="reveal hidden" id="reveal">
+      <p class="small-cap">A LETTER JUST FOR YOU</p>
+      <h2>편지를 꺼내보세요</h2>
+      <p class="swipe-hint">카드를 위로 쓸어 올리거나 눌러주세요 <span>↑</span></p>
+      <div class="swipe-zone" id="swipeZone" role="button" tabindex="0" aria-label="카드를 위로 밀어 꺼내기">
+        <div class="mini-card">MERRY<br><em>Christmas</em><br><span>WITH LOVE · 2026</span></div>
+        <div class="swipe-arrow">↑</div>
+      </div>
+    </section>
+
+    <article class="invitation hidden" id="invitation">
+      <div class="card-inner">
+        <div class="card-ornament">✦　❧　✦</div>
+        <p class="card-kicker">YOU ARE WARMLY INVITED TO</p>
+        <h2>Christmas<br><em>Gathering</em></h2>
+        <div class="divider"><span>✧</span></div>
+        <p class="dear">Dear <strong id="recipientOnCard">Friend</strong>,</p>
+        <p class="message">한 해의 끝자락, 반짝이는 불빛과 따뜻한 웃음을 함께 나누고 싶어요.<br>소중한 당신을 크리스마스 파티에 초대합니다.</p>
+        <div class="details">
+          <div><span>DATE</span><strong>DECEMBER __, 2026</strong></div>
+          <div><span>TIME</span><strong>__:__ PM</strong></div>
+          <div><span>PLACE</span><strong>TO BE ANNOUNCED</strong></div>
+          <div><span>DRESS CODE</span><strong>A TOUCH OF CHRISTMAS</strong></div>
+        </div>
+        <p class="closing">Can't wait to celebrate with you!</p>
+        <div class="card-ornament bottom">❧　MERRY CHRISTMAS　❧</div>
+      </div>
+      <button class="back-button" id="backButton">봉투로 돌아가기 ↶</button>
+    </article>
+
+    <footer>
+      <span>MADE WITH LOVE</span><span>✦</span><span>CHRISTMAS POST · 2026</span>
+    </footer>
+    <button class="sound-toggle" id="soundToggle" aria-pressed="true" title="소리 켜기/끄기">♫ SOUND ON</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
